@@ -20,11 +20,25 @@ unless asked otherwise.
 
 ## Critical convention: duplicated header/footer
 
-The `<header>` (topbar + nav) and `<footer>` blocks are **copy-pasted into all 7 HTML
-files**. Any change to the menu or footer must be applied to every page. The only
-per-page differences are: `aria-current="page"` on the active link, and dropdown hrefs
-that become same-page anchors (`#bill-of-sale` vs `historic-correspondence.html#bill-of-sale`)
-on their own page.
+The masthead, `<header>` (topbar + nav) and `<footer>` blocks are **copy-pasted into
+all 7 HTML files**. Any change to the menu, masthead, or footer must be applied to
+every page. The only per-page differences are: `aria-current="page"` on the active
+link, and dropdown hrefs that become same-page anchors (`#bill-of-sale` vs
+`historic-correspondence.html#bill-of-sale`) on their own page.
+
+## Logo & masthead
+
+- `assets/logo.png` — the family logo (arched "GUICHON FAMILY HISTORY" over a roots
+  motif; navy + gold, transparent background). Shown in the `.masthead` band — a
+  parchment strip above the dark sticky nav on every page, linking home. The nav bar
+  itself has **no text brand**; don't put the full-color logo on dark backgrounds
+  (its navy lettering disappears).
+- `assets/favicon.png` — roots-only crop of the logo, linked in every page `<head>`.
+- Source file: `~/Downloads/Gemini_Generated_Image_kb14zxkb14zxkb14-2.png` (trimmed
+  via PIL; white/transparent margins removed). Regenerate favicon by cropping the
+  bottom ~38% of the trimmed logo.
+- The homepage hero h1 is deliberately *not* "Guichon Family History" — the logo
+  directly above already says that.
 
 ## Design system ("pioneer west")
 
