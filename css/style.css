@@ -42,6 +42,18 @@ a:hover { color: var(--leather-dark); }
 
 /* ------------------------------------------------------------------ header */
 
+.masthead {
+  display: block;
+  background: var(--parchment);
+  text-align: center;
+  padding: 26px 20px 18px;
+}
+.masthead img {
+  height: clamp(84px, 12vw, 128px);
+  width: auto;
+  display: inline-block;
+}
+
 .topbar {
   background: var(--ink);
   color: var(--parchment);
@@ -57,24 +69,11 @@ a:hover { color: var(--leather-dark); }
   padding: 0 20px;
   display: flex;
   align-items: center;
-  justify-content: space-between;
+  justify-content: center;
   gap: 16px;
-  min-height: 64px;
+  min-height: 52px;
   flex-wrap: wrap;
 }
-
-.brand {
-  font-family: var(--font-display);
-  font-size: 1.15rem;
-  font-weight: 700;
-  letter-spacing: 0.04em;
-  color: var(--parchment);
-  text-decoration: none;
-  padding: 10px 0;
-  white-space: nowrap;
-}
-.brand .amp { color: var(--gold); }
-.brand:hover { color: #fff; }
 
 .nav-toggle {
   display: none;
